@@ -1,0 +1,37 @@
+{
+  "canonical_observed_revision": "6ff8c82428d3e91b43d454f7dcdc42431feebe3e",
+  "canonical_repository": "SZLHOLDINGS/szl-foundation-confirmation",
+  "delete_api_supports_parent_revision": false,
+  "deletion_status": "PRESERVATION_ONLY_NOT_A_DELETION_RECEIPT",
+  "files": [
+    {
+      "archived_path": "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473/.gitattributes",
+      "git_blob": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "size": 1519,
+      "source_path": ".gitattributes"
+    },
+    {
+      "archived_path": "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473/README.md",
+      "git_blob": "49673ecabc873533eede70a2bed48421a3d52c1d",
+      "sha256": "6086dcc23e9adbf84f9c8536da0789d2105802772fbeb46d824095f120ebd746",
+      "size": 210,
+      "source_path": "README.md"
+    }
+  ],
+  "preservation_base_revision": "e841f10bc031f63674cd5dd58332a1d183fecaf7",
+  "preservation_repository": "SZLHOLDINGS/foundation-confirmation-v2",
+  "reason": "Empty personal template; implementation remains in the canonical organization Space.",
+  "schema": "szl.empty-space-retirement-preservation.v1",
+  "scientific_overall_gate": "FAILED",
+  "source_history": {
+    "author": "betterwithage",
+    "commits": 1,
+    "created_at": "2026-10-01T00:20:05Z",
+    "title": "initial commit"
+  },
+  "source_repository": "betterwithage/foundation-confirmation-v2",
+  "source_revision": "7870ffa7a546da197befc3302456bb90aa21b473",
+  "source_secrets_count": 0,
+  "source_variables_count": 0
+}

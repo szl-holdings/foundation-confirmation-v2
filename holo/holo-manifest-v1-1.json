@@ -1,0 +1,26 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "archive",
+  "archive/retired-personal-foundation-confirmation-v2",
+  "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473",
+  "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473/.gitattributes",
+  "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473/README.md",
+  "archive/retired-personal-foundation-confirmation-v2/7870ffa7a546da197befc3302456bb90aa21b473/manifest.json",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "default.conf",
+  "index.html"
+ ],
+ "generated_utc": "2026-11-26T23:32:36Z",
+ "head": "7cfbd64fb36c89f6d15274caf4b96ff4fea89a29",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/foundation-confirmation-v2",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
