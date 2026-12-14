@@ -2,10 +2,20 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/foundation-confirmation-v2](https://huggingface.co/spaces/SZLHOLDINGS/foundation-confirmation-v2), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The repository is an operational GitHub-side source mirror of the Hugging Face Space `SZLHOLDINGS/foundation-confirmation-v2`, wired on 2026-12-08. The excerpt does not state clinical status or data-acceptance rules; non-clinical status, patient-data or PHI handling, and synthetic-only operation are UNKNOWN.
+
 ## Run it
 
 - ```bash
 docker build -t foundation-confirmation-v2 . && docker run -p 7860:7860 foundation-confirmation-v2
+## What this is NOT
+
+- It is not the canonical Space. The excerpt identifies it as a retired duplicate and directs users to `SZLHOLDINGS/szl-foundation-confirmation`.
+- It is not a complete mirror of every Space file. Twelve text files were mirrored; `Dockerfile`, the listed archived `.gitattributes`, and `default.conf` were skipped as binary or larger than 256 KB, and binaries remain on the Space.
+- It is not a change to the registered benchmark outcome. The sealed Foundation Confirmation v0.4 release remains FAILED because its clean-family utility regression exceeds the registered threshold.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/foundation-confirmation-v2
 
